@@ -1,0 +1,38 @@
+{% extends 'com_base.html' %}
+{% block content %}
+    <h1 style="text-align: center;">Edit Job</h1>
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        <div class="form-group">
+            <label for="job">Job Title:</label>
+            <input type="text" class="form-control" id="job" name="job" value="{{ job.job }}">
+        </div>
+        <div class="form-group">
+            <label for="details">Details:</label>
+            <textarea class="form-control" id="details" name="details">{{ job.details }}</textarea>
+        </div>
+        <div class="form-group">
+            <label for="salary">Salary:</label>
+            <input type="text" class="form-control" id="salary" name="salary" value="{{ job.salary }}">
+        </div>
+        <div class="form-group">
+            <label for="location">Location:</label>
+            <input type="text" class="form-control" id="location" name="location" value="{{ job.location }}">
+        </div>
+        <div class="form-group">
+            <label for="description">Description:</label>
+            <textarea class="form-control" id="description" name="description">{{ job.description }}</textarea>
+        </div>
+        <div class="form-group">
+            <label for="skill">Skills Required:</label>
+            <textarea class="form-control" id="skill" name="skill">{{ job.skill }}</textarea>
+        </div>
+        <div class="form-group">
+            <label for="education">Education Required:</label>
+            <textarea class="form-control" id="education" name="education">{{ job.education }}</textarea>
+        </div>
+        <!-- Input fields for files -->
+        
+        <button type="submit" class="btn btn-primary">Save</button>
+    </form>
+{% endblock content %}

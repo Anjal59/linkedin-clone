@@ -1,0 +1,47 @@
+{% extends 'com_base.html' %}
+
+{% block content %}
+<br>
+<div class="container">
+    <h1 class="text-center">Create Job</h1>
+    <form method="POST">
+        {% csrf_token %}
+        <div class="form-group">
+            <label for="job">Job Title:</label><br>
+            <input type="text" class="form-control" id="job" name="job"><br>
+        </div>
+        
+        <div class="form-group">
+            <label for="details">Job Details:</label><br>
+            <textarea class="form-control" id="details" name="details"></textarea><br>
+        </div>
+        
+        <div class="form-group">
+            <label for="salary">Salary:</label><br>
+            <input type="text" class="form-control" id="salary" name="salary"><br>
+        </div>
+        
+        <div class="form-group">
+            <label for="location">Location:</label><br>
+            <input type="text" class="form-control" id="location" name="location"><br>
+        </div>
+        
+        <div class="form-group">
+            <label for="description">Job Description:</label><br>
+            <textarea class="form-control" id="description" name="description"></textarea><br>
+        </div>
+        
+        <div class="form-group">
+            <label for="education">Required Education:</label><br>
+            <textarea class="form-control" id="education" name="education"></textarea><br>
+        </div>
+        
+        <div class="form-group">
+            <label for="skill">Required Skills:</label><br>
+            <textarea class="form-control" id="skill" name="skill"></textarea><br>
+        </div>
+        
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+</div>
+{% endblock content %}
