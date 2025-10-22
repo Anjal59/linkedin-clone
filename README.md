@@ -42,3 +42,38 @@ This project replicates key LinkedIn features such as user authentication, profi
 
 ## 📂 Project Structure
 
+linkedin_clone/
+│
+├── accounts/ # User authentication & profiles
+├── posts/ # Posts, likes, and comments
+├── templates/ # HTML templates
+├── static/ # CSS, JS, images
+├── linkedin_clone/ # Project settings
+├── db.sqlite3 # Database
+└── manage.py # Django project manager
+
+
+## ⚙️ Installation & Setup
+
+Follow these steps to run the project locally:
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/YOUR_USERNAME/linkedin-clone.git
+cd linkedin-clone
+
+python -m venv venv
+venv\Scripts\activate        # On Windows
+source venv/bin/activate     # On Mac/Linux
+
+pip install -r requirements.txt
+
+python manage.py makemigrations
+python manage.py migrate
+
+python manage.py createsuperuser
+
+python manage.py runserver
+
+
+
